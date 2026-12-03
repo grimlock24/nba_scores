@@ -1,344 +1,344 @@
 {
   "title": "NBA Draft League 2026-2027",
-  "updated": "November 23, 2026 at 11:56 PM",
-  "currentWeek": "week_5",
+  "updated": "December 2, 2026 at 4:37 PM",
+  "currentWeek": "week_7",
   "playerOfWeek": {
-    "week": "week_5",
+    "week": "week_7",
     "players": [
-      "Christian"
+      "Stup"
     ],
-    "points": 13
+    "points": 4
   },
   "standings": [
     {
-      "Team": "Los Angeles Lakers",
+      "Team": "Houston Rockets",
       "Conference": "Western",
-      "Division": "Pacific",
-      "W": 14,
-      "L": 3,
-      "PCT": 0.8235294117647058,
-      "PF": 2040,
-      "PA": 1935,
-      "STRK": "1W"
+      "Division": "Southwest",
+      "W": 17,
+      "L": 5,
+      "PCT": 0.7727272727272727,
+      "PF": 2602,
+      "PA": 2400,
+      "STRK": "5W"
     },
     {
       "Team": "Philadelphia 76ers",
       "Conference": "Eastern",
       "Division": "Atlantic",
-      "W": 14,
-      "L": 3,
-      "PCT": 0.8235294117647058,
-      "PF": 1964,
-      "PA": 1914,
-      "STRK": "5W"
+      "W": 17,
+      "L": 5,
+      "PCT": 0.7727272727272727,
+      "PF": 2493,
+      "PA": 2461,
+      "STRK": "1W"
     },
     {
       "Team": "San Antonio Spurs",
       "Conference": "Western",
       "Division": "Southwest",
-      "W": 14,
-      "L": 3,
-      "PCT": 0.8235294117647058,
-      "PF": 1994,
-      "PA": 1791,
-      "STRK": "2W"
-    },
-    {
-      "Team": "Houston Rockets",
-      "Conference": "Western",
-      "Division": "Southwest",
-      "W": 12,
+      "W": 17,
       "L": 5,
-      "PCT": 0.7058823529411765,
-      "PF": 2010,
-      "PA": 1880,
+      "PCT": 0.7727272727272727,
+      "PF": 2578,
+      "PA": 2347,
       "STRK": "1L"
     },
     {
-      "Team": "Memphis Grizzlies",
+      "Team": "Los Angeles Lakers",
       "Conference": "Western",
-      "Division": "Southwest",
-      "W": 12,
+      "Division": "Pacific",
+      "W": 16,
       "L": 5,
-      "PCT": 0.7058823529411765,
-      "PF": 2049,
-      "PA": 1895,
+      "PCT": 0.7619047619047619,
+      "PF": 2453,
+      "PA": 2333,
       "STRK": "1L"
     },
     {
       "Team": "Minnesota Timberwolves",
       "Conference": "Western",
       "Division": "Northwest",
-      "W": 12,
-      "L": 5,
-      "PCT": 0.7058823529411765,
-      "PF": 1953,
-      "PA": 1788,
-      "STRK": "1W"
+      "W": 16,
+      "L": 6,
+      "PCT": 0.7272727272727273,
+      "PF": 2546,
+      "PA": 2326,
+      "STRK": "2W"
     },
     {
-      "Team": "Denver Nuggets",
+      "Team": "Memphis Grizzlies",
       "Conference": "Western",
-      "Division": "Northwest",
-      "W": 10,
-      "L": 5,
-      "PCT": 0.6666666666666666,
-      "PF": 1755,
-      "PA": 1728,
-      "STRK": "3W"
-    },
-    {
-      "Team": "Atlanta Hawks",
-      "Conference": "Eastern",
-      "Division": "Southeast",
-      "W": 11,
-      "L": 6,
-      "PCT": 0.6470588235294118,
-      "PF": 1984,
-      "PA": 1931,
-      "STRK": "4W"
-    },
-    {
-      "Team": "Boston Celtics",
-      "Conference": "Eastern",
-      "Division": "Atlantic",
-      "W": 11,
-      "L": 6,
-      "PCT": 0.6470588235294118,
-      "PF": 1891,
-      "PA": 1736,
-      "STRK": "4L"
-    },
-    {
-      "Team": "New York Knicks",
-      "Conference": "Eastern",
-      "Division": "Atlantic",
-      "W": 11,
-      "L": 6,
-      "PCT": 0.6470588235294118,
-      "PF": 1852,
-      "PA": 1755,
-      "STRK": "5W"
-    },
-    {
-      "Team": "Detroit Pistons",
-      "Conference": "Eastern",
-      "Division": "Central",
-      "W": 10,
-      "L": 6,
-      "PCT": 0.625,
-      "PF": 1814,
-      "PA": 1737,
+      "Division": "Southwest",
+      "W": 15,
+      "L": 7,
+      "PCT": 0.6818181818181818,
+      "PF": 2587,
+      "PA": 2418,
       "STRK": "2L"
-    },
-    {
-      "Team": "Miami Heat",
-      "Conference": "Eastern",
-      "Division": "Southeast",
-      "W": 10,
-      "L": 6,
-      "PCT": 0.625,
-      "PF": 1931,
-      "PA": 1911,
-      "STRK": "7W"
     },
     {
       "Team": "Portland Trail Blazers",
       "Conference": "Western",
       "Division": "Northwest",
-      "W": 10,
-      "L": 6,
-      "PCT": 0.625,
-      "PF": 1858,
-      "PA": 1765,
+      "W": 14,
+      "L": 7,
+      "PCT": 0.6666666666666666,
+      "PF": 2434,
+      "PA": 2303,
       "STRK": "1L"
+    },
+    {
+      "Team": "Atlanta Hawks",
+      "Conference": "Eastern",
+      "Division": "Southeast",
+      "W": 13,
+      "L": 7,
+      "PCT": 0.65,
+      "PF": 2303,
+      "PA": 2230,
+      "STRK": "1L"
+    },
+    {
+      "Team": "Detroit Pistons",
+      "Conference": "Eastern",
+      "Division": "Central",
+      "W": 13,
+      "L": 7,
+      "PCT": 0.65,
+      "PF": 2244,
+      "PA": 2128,
+      "STRK": "1W"
+    },
+    {
+      "Team": "Miami Heat",
+      "Conference": "Eastern",
+      "Division": "Southeast",
+      "W": 13,
+      "L": 7,
+      "PCT": 0.65,
+      "PF": 2372,
+      "PA": 2346,
+      "STRK": "3W"
+    },
+    {
+      "Team": "Boston Celtics",
+      "Conference": "Eastern",
+      "Division": "Atlantic",
+      "W": 13,
+      "L": 8,
+      "PCT": 0.6190476190476191,
+      "PF": 2338,
+      "PA": 2166,
+      "STRK": "1W"
     },
     {
       "Team": "Dallas Mavericks",
       "Conference": "Western",
       "Division": "Southwest",
-      "W": 10,
-      "L": 7,
-      "PCT": 0.5882352941176471,
-      "PF": 1911,
-      "PA": 1912,
-      "STRK": "3W"
-    },
-    {
-      "Team": "Oklahoma City Thunder",
-      "Conference": "Western",
-      "Division": "Northwest",
-      "W": 10,
-      "L": 7,
-      "PCT": 0.5882352941176471,
-      "PF": 1921,
-      "PA": 1859,
+      "W": 12,
+      "L": 8,
+      "PCT": 0.6,
+      "PF": 2245,
+      "PA": 2247,
       "STRK": "1L"
     },
     {
-      "Team": "Phoenix Suns",
+      "Team": "Denver Nuggets",
       "Conference": "Western",
-      "Division": "Pacific",
-      "W": 8,
-      "L": 7,
-      "PCT": 0.5333333333333333,
-      "PF": 1708,
-      "PA": 1721,
-      "STRK": "3W"
+      "Division": "Northwest",
+      "W": 11,
+      "L": 8,
+      "PCT": 0.5789473684210527,
+      "PF": 2180,
+      "PA": 2185,
+      "STRK": "2L"
     },
     {
-      "Team": "Cleveland Cavaliers",
+      "Team": "New York Knicks",
       "Conference": "Eastern",
-      "Division": "Central",
-      "W": 9,
-      "L": 8,
-      "PCT": 0.5294117647058824,
-      "PF": 2020,
-      "PA": 1980,
-      "STRK": "1W"
+      "Division": "Atlantic",
+      "W": 12,
+      "L": 9,
+      "PCT": 0.5714285714285714,
+      "PF": 2303,
+      "PA": 2220,
+      "STRK": "3L"
     },
     {
       "Team": "Golden State Warriors",
       "Conference": "Western",
       "Division": "Pacific",
-      "W": 9,
-      "L": 8,
-      "PCT": 0.5294117647058824,
-      "PF": 1891,
-      "PA": 1905,
+      "W": 11,
+      "L": 10,
+      "PCT": 0.5238095238095238,
+      "PF": 2329,
+      "PA": 2348,
+      "STRK": "1L"
+    },
+    {
+      "Team": "Oklahoma City Thunder",
+      "Conference": "Western",
+      "Division": "Northwest",
+      "W": 11,
+      "L": 10,
+      "PCT": 0.5238095238095238,
+      "PF": 2367,
+      "PA": 2317,
       "STRK": "1W"
     },
     {
       "Team": "Orlando Magic",
       "Conference": "Eastern",
       "Division": "Southeast",
-      "W": 7,
-      "L": 9,
-      "PCT": 0.4375,
-      "PF": 1740,
-      "PA": 1806,
+      "W": 9,
+      "L": 10,
+      "PCT": 0.47368421052631576,
+      "PF": 2050,
+      "PA": 2102,
+      "STRK": "2W"
+    },
+    {
+      "Team": "Phoenix Suns",
+      "Conference": "Western",
+      "Division": "Pacific",
+      "W": 9,
+      "L": 11,
+      "PCT": 0.45,
+      "PF": 2243,
+      "PA": 2285,
+      "STRK": "4L"
+    },
+    {
+      "Team": "Cleveland Cavaliers",
+      "Conference": "Eastern",
+      "Division": "Central",
+      "W": 9,
+      "L": 12,
+      "PCT": 0.42857142857142855,
+      "PF": 2456,
+      "PA": 2471,
+      "STRK": "4L"
+    },
+    {
+      "Team": "Chicago Bulls",
+      "Conference": "Eastern",
+      "Division": "Central",
+      "W": 8,
+      "L": 12,
+      "PCT": 0.4,
+      "PF": 2326,
+      "PA": 2430,
+      "STRK": "4W"
+    },
+    {
+      "Team": "Toronto Raptors",
+      "Conference": "Eastern",
+      "Division": "Atlantic",
+      "W": 8,
+      "L": 12,
+      "PCT": 0.4,
+      "PF": 2252,
+      "PA": 2222,
       "STRK": "1L"
+    },
+    {
+      "Team": "Indiana Pacers",
+      "Conference": "Eastern",
+      "Division": "Central",
+      "W": 7,
+      "L": 14,
+      "PCT": 0.3333333333333333,
+      "PF": 2341,
+      "PA": 2409,
+      "STRK": "1W"
     },
     {
       "Team": "Washington Wizards",
       "Conference": "Eastern",
       "Division": "Southeast",
       "W": 7,
-      "L": 11,
-      "PCT": 0.3888888888888889,
-      "PF": 1986,
-      "PA": 2077,
-      "STRK": "3W"
-    },
-    {
-      "Team": "Toronto Raptors",
-      "Conference": "Eastern",
-      "Division": "Atlantic",
-      "W": 6,
-      "L": 10,
-      "PCT": 0.375,
-      "PF": 1785,
-      "PA": 1782,
-      "STRK": "1W"
-    },
-    {
-      "Team": "Indiana Pacers",
-      "Conference": "Eastern",
-      "Division": "Central",
-      "W": 5,
-      "L": 12,
-      "PCT": 0.29411764705882354,
-      "PF": 1898,
-      "PA": 1963,
-      "STRK": "4L"
+      "L": 14,
+      "PCT": 0.3333333333333333,
+      "PF": 2296,
+      "PA": 2439,
+      "STRK": "3L"
     },
     {
       "Team": "New Orleans Pelicans",
       "Conference": "Western",
       "Division": "Southwest",
-      "W": 5,
-      "L": 13,
-      "PCT": 0.2777777777777778,
-      "PF": 2057,
-      "PA": 2205,
-      "STRK": "3L"
+      "W": 7,
+      "L": 15,
+      "PCT": 0.3181818181818182,
+      "PF": 2503,
+      "PA": 2649,
+      "STRK": "1W"
     },
     {
       "Team": "Charlotte Hornets",
       "Conference": "Eastern",
       "Division": "Southeast",
-      "W": 4,
-      "L": 11,
-      "PCT": 0.26666666666666666,
-      "PF": 1499,
-      "PA": 1657,
-      "STRK": "4L"
-    },
-    {
-      "Team": "LA Clippers",
-      "Conference": "Western",
-      "Division": "Pacific",
-      "W": 4,
-      "L": 11,
-      "PCT": 0.26666666666666666,
-      "PF": 1667,
-      "PA": 1764,
-      "STRK": "3L"
-    },
-    {
-      "Team": "Chicago Bulls",
-      "Conference": "Eastern",
-      "Division": "Central",
-      "W": 4,
-      "L": 12,
-      "PCT": 0.25,
-      "PF": 1866,
-      "PA": 1993,
-      "STRK": "2L"
+      "W": 5,
+      "L": 14,
+      "PCT": 0.2631578947368421,
+      "PF": 1946,
+      "PA": 2102,
+      "STRK": "1W"
     },
     {
       "Team": "Brooklyn Nets",
       "Conference": "Eastern",
       "Division": "Atlantic",
-      "W": 3,
-      "L": 12,
-      "PCT": 0.2,
-      "PF": 1663,
-      "PA": 1782,
-      "STRK": "4L"
+      "W": 5,
+      "L": 15,
+      "PCT": 0.25,
+      "PF": 2202,
+      "PA": 2370,
+      "STRK": "1L"
+    },
+    {
+      "Team": "LA Clippers",
+      "Conference": "Western",
+      "Division": "Pacific",
+      "W": 5,
+      "L": 15,
+      "PCT": 0.25,
+      "PF": 2179,
+      "PA": 2299,
+      "STRK": "1W"
     },
     {
       "Team": "Utah Jazz",
       "Conference": "Western",
       "Division": "Northwest",
-      "W": 3,
-      "L": 15,
-      "PCT": 0.16666666666666666,
-      "PF": 1955,
-      "PA": 2083,
-      "STRK": "2L"
+      "W": 5,
+      "L": 17,
+      "PCT": 0.22727272727272727,
+      "PF": 2382,
+      "PA": 2527,
+      "STRK": "2W"
+    },
+    {
+      "Team": "Milwaukee Bucks",
+      "Conference": "Eastern",
+      "Division": "Central",
+      "W": 4,
+      "L": 18,
+      "PCT": 0.18181818181818182,
+      "PF": 2421,
+      "PA": 2633,
+      "STRK": "2W"
     },
     {
       "Team": "Sacramento Kings",
       "Conference": "Western",
       "Division": "Pacific",
       "W": 2,
-      "L": 14,
-      "PCT": 0.125,
-      "PF": 1709,
-      "PA": 1906,
-      "STRK": "1W"
-    },
-    {
-      "Team": "Milwaukee Bucks",
-      "Conference": "Eastern",
-      "Division": "Central",
-      "W": 1,
-      "L": 16,
-      "PCT": 0.058823529411764705,
-      "PF": 1859,
-      "PA": 2069,
-      "STRK": "13L"
+      "L": 18,
+      "PCT": 0.1,
+      "PF": 2129,
+      "PA": 2387,
+      "STRK": "4L"
     }
   ],
   "draft": [
@@ -560,7 +560,7 @@
       "Pick": 1,
       "Team": "Sacramento Kings",
       "Selection": "Losses",
-      "Points": 14
+      "Points": 18
     },
     {
       "Player": "Trace",
@@ -568,7 +568,7 @@
       "Pick": 12,
       "Team": "LA Clippers",
       "Selection": "Losses",
-      "Points": 11
+      "Points": 15
     },
     {
       "Player": "Trace",
@@ -576,7 +576,7 @@
       "Pick": 13,
       "Team": "Washington Wizards",
       "Selection": "Losses",
-      "Points": 11
+      "Points": 14
     },
     {
       "Player": "Trace",
@@ -584,7 +584,7 @@
       "Pick": 24,
       "Team": "Los Angeles Lakers",
       "Selection": "Wins",
-      "Points": 14
+      "Points": 16
     },
     {
       "Player": "Trace",
@@ -592,7 +592,7 @@
       "Pick": 25,
       "Team": "Golden State Warriors",
       "Selection": "Wins",
-      "Points": 9
+      "Points": 11
     },
     {
       "Player": "Christian",
@@ -600,7 +600,7 @@
       "Pick": 4,
       "Team": "Brooklyn Nets",
       "Selection": "Losses",
-      "Points": 12
+      "Points": 15
     },
     {
       "Player": "Christian",
@@ -616,7 +616,7 @@
       "Pick": 16,
       "Team": "Minnesota Timberwolves",
       "Selection": "Wins",
-      "Points": 12
+      "Points": 16
     },
     {
       "Player": "Christian",
@@ -624,7 +624,7 @@
       "Pick": 21,
       "Team": "Utah Jazz",
       "Selection": "Losses",
-      "Points": 15
+      "Points": 17
     },
     {
       "Player": "Christian",
@@ -632,7 +632,7 @@
       "Pick": 28,
       "Team": "Orlando Magic",
       "Selection": "Wins",
-      "Points": 7
+      "Points": 9
     },
     {
       "Player": "Stup",
@@ -640,7 +640,7 @@
       "Pick": 6,
       "Team": "New York Knicks",
       "Selection": "Wins",
-      "Points": 11
+      "Points": 12
     },
     {
       "Player": "Stup",
@@ -648,7 +648,7 @@
       "Pick": 7,
       "Team": "Boston Celtics",
       "Selection": "Wins",
-      "Points": 11
+      "Points": 13
     },
     {
       "Player": "Stup",
@@ -656,7 +656,7 @@
       "Pick": 18,
       "Team": "Houston Rockets",
       "Selection": "Wins",
-      "Points": 12
+      "Points": 17
     },
     {
       "Player": "Stup",
@@ -664,7 +664,7 @@
       "Pick": 19,
       "Team": "Miami Heat",
       "Selection": "Wins",
-      "Points": 10
+      "Points": 13
     },
     {
       "Player": "Stup",
@@ -672,7 +672,7 @@
       "Pick": 30,
       "Team": "Portland Trail Blazers",
       "Selection": "Wins",
-      "Points": 10
+      "Points": 14
     },
     {
       "Player": "Ryan",
@@ -680,7 +680,7 @@
       "Pick": 3,
       "Team": "San Antonio Spurs",
       "Selection": "Wins",
-      "Points": 14
+      "Points": 17
     },
     {
       "Player": "Ryan",
@@ -688,7 +688,7 @@
       "Pick": 10,
       "Team": "New Orleans Pelicans",
       "Selection": "Losses",
-      "Points": 13
+      "Points": 15
     },
     {
       "Player": "Ryan",
@@ -696,7 +696,7 @@
       "Pick": 15,
       "Team": "Philadelphia 76ers",
       "Selection": "Wins",
-      "Points": 14
+      "Points": 17
     },
     {
       "Player": "Ryan",
@@ -704,7 +704,7 @@
       "Pick": 22,
       "Team": "Indiana Pacers",
       "Selection": "Wins",
-      "Points": 5
+      "Points": 7
     },
     {
       "Player": "Ryan",
@@ -712,7 +712,7 @@
       "Pick": 27,
       "Team": "Phoenix Suns",
       "Selection": "Losses",
-      "Points": 7
+      "Points": 11
     },
     {
       "Player": "Billy",
@@ -720,7 +720,7 @@
       "Pick": 5,
       "Team": "Milwaukee Bucks",
       "Selection": "Losses",
-      "Points": 16
+      "Points": 18
     },
     {
       "Player": "Billy",
@@ -728,7 +728,7 @@
       "Pick": 8,
       "Team": "Detroit Pistons",
       "Selection": "Wins",
-      "Points": 10
+      "Points": 13
     },
     {
       "Player": "Billy",
@@ -744,7 +744,7 @@
       "Pick": 20,
       "Team": "Toronto Raptors",
       "Selection": "Wins",
-      "Points": 6
+      "Points": 8
     },
     {
       "Player": "Billy",
@@ -752,7 +752,7 @@
       "Pick": 29,
       "Team": "Atlanta Hawks",
       "Selection": "Wins",
-      "Points": 11
+      "Points": 13
     },
     {
       "Player": "Alexander",
@@ -760,7 +760,7 @@
       "Pick": 2,
       "Team": "Oklahoma City Thunder",
       "Selection": "Wins",
-      "Points": 10
+      "Points": 11
     },
     {
       "Player": "Alexander",
@@ -768,7 +768,7 @@
       "Pick": 11,
       "Team": "Memphis Grizzlies",
       "Selection": "Losses",
-      "Points": 5
+      "Points": 7
     },
     {
       "Player": "Alexander",
@@ -776,7 +776,7 @@
       "Pick": 14,
       "Team": "Denver Nuggets",
       "Selection": "Wins",
-      "Points": 10
+      "Points": 11
     },
     {
       "Player": "Alexander",
@@ -784,7 +784,7 @@
       "Pick": 23,
       "Team": "Dallas Mavericks",
       "Selection": "Losses",
-      "Points": 7
+      "Points": 8
     },
     {
       "Player": "Alexander",
@@ -792,68 +792,68 @@
       "Pick": 26,
       "Team": "Charlotte Hornets",
       "Selection": "Losses",
-      "Points": 11
+      "Points": 14
     }
   ],
   "playerScores": [
     {
       "Player": "Trace",
-      "Points": 59,
+      "Points": 74,
       "PointsBack": 0,
-      "WeeksWon": 2,
+      "WeeksWon": 3,
       "StartingMax": 398,
-      "MaxPossible": 377,
-      "PointsRemaining": 318,
+      "MaxPossible": 372,
+      "PointsRemaining": 298,
       "Status": "In contention"
     },
     {
       "Player": "Christian",
-      "Points": 58,
-      "PointsBack": 1,
+      "Points": 69,
+      "PointsBack": 5,
       "WeeksWon": 2,
-      "StartingMax": 401,
-      "MaxPossible": 379,
-      "PointsRemaining": 321,
+      "StartingMax": 400,
+      "MaxPossible": 368,
+      "PointsRemaining": 299,
       "Status": "In contention"
     },
     {
       "Player": "Stup",
-      "Points": 54,
+      "Points": 69,
       "PointsBack": 5,
       "WeeksWon": 1,
       "StartingMax": 385,
-      "MaxPossible": 360,
-      "PointsRemaining": 306,
+      "MaxPossible": 354,
+      "PointsRemaining": 285,
       "Status": "In contention"
     },
     {
       "Player": "Ryan",
-      "Points": 53,
-      "PointsBack": 6,
+      "Points": 67,
+      "PointsBack": 7,
       "WeeksWon": 0,
       "StartingMax": 399,
-      "MaxPossible": 370,
-      "PointsRemaining": 317,
+      "MaxPossible": 363,
+      "PointsRemaining": 296,
       "Status": "In contention"
     },
     {
       "Player": "Billy",
-      "Points": 52,
-      "PointsBack": 7,
+      "Points": 61,
+      "PointsBack": 13,
       "WeeksWon": 1,
       "StartingMax": 388,
-      "MaxPossible": 360,
-      "PointsRemaining": 308,
+      "MaxPossible": 349,
+      "PointsRemaining": 288,
       "Status": "In contention"
     },
     {
       "Player": "Alexander",
-      "Points": 43,
-      "PointsBack": 16,
+      "Points": 51,
+      "PointsBack": 23,
       "WeeksWon": 0,
       "StartingMax": 398,
-      "MaxPossible": 361,
-      "PointsRemaining": 318,
+      "MaxPossible": 350,
+      "PointsRemaining": 299,
       "Status": "In contention"
     }
   ],
@@ -897,6 +897,22 @@
       "Christian": 13,
       "Billy": 11,
       "Stup": 9
+    },
+    "week_6": {
+      "Trace": 13,
+      "Alexander": 5,
+      "Ryan": 11,
+      "Christian": 9,
+      "Billy": 8,
+      "Stup": 11
+    },
+    "week_7": {
+      "Trace": 2,
+      "Alexander": 3,
+      "Ryan": 3,
+      "Christian": 2,
+      "Billy": 1,
+      "Stup": 4
     }
   },
   "weeklyRecords": {
@@ -1098,6 +1114,84 @@
           "Player": "Alexander",
           "Correct": 7,
           "Incorrect": 9
+        }
+      ]
+    },
+    "week_6": {
+      "start": "2026-11-24",
+      "end": "2026-11-30",
+      "complete": true,
+      "winners": [
+        "Trace"
+      ],
+      "records": [
+        {
+          "Player": "Trace",
+          "Correct": 13,
+          "Incorrect": 2
+        },
+        {
+          "Player": "Ryan",
+          "Correct": 11,
+          "Incorrect": 7
+        },
+        {
+          "Player": "Stup",
+          "Correct": 11,
+          "Incorrect": 5
+        },
+        {
+          "Player": "Christian",
+          "Correct": 9,
+          "Incorrect": 8
+        },
+        {
+          "Player": "Billy",
+          "Correct": 8,
+          "Incorrect": 7
+        },
+        {
+          "Player": "Alexander",
+          "Correct": 5,
+          "Incorrect": 10
+        }
+      ]
+    },
+    "week_7": {
+      "start": "2026-12-01",
+      "end": "2026-12-07",
+      "complete": false,
+      "winners": [],
+      "records": [
+        {
+          "Player": "Stup",
+          "Correct": 4,
+          "Incorrect": 2
+        },
+        {
+          "Player": "Alexander",
+          "Correct": 3,
+          "Incorrect": 2
+        },
+        {
+          "Player": "Ryan",
+          "Correct": 3,
+          "Incorrect": 2
+        },
+        {
+          "Player": "Christian",
+          "Correct": 2,
+          "Incorrect": 2
+        },
+        {
+          "Player": "Trace",
+          "Correct": 2,
+          "Incorrect": 3
+        },
+        {
+          "Player": "Billy",
+          "Correct": 1,
+          "Incorrect": 4
         }
       ]
     }
@@ -1380,7 +1474,7 @@
       ]
     }
   ],
-  "gamesPlayed": 248,
+  "gamesPlayed": 311,
   "possiblePointsAvailable": true,
-  "scheduleGameCount": 1200
+  "scheduleGameCount": 1226
 }
